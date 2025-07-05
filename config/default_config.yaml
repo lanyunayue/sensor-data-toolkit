@@ -1,0 +1,38 @@
+
+# 默认配置文件
+# 车载传感器数据工具包配置
+
+# CAN 解析配置
+can_parser:
+  # 默认字节序: intel (小端) 或 motorola (大端)
+  default_byte_order: intel
+  # 时间戳单位: s (秒) 或 ms (毫秒)
+  timestamp_unit: s
+
+# 可视化配置
+visualization:
+  # 图片尺寸
+  figure_width: 12
+  figure_height: 6
+  # DPI
+  dpi: 150
+  # 样式
+  style: seaborn
+  # 中文字体
+  chinese_font: SimHei
+
+# 报告配置
+report:
+  # 每个信号最多写入的数据行数
+  max_rows_per_signal: 10000
+  # 是否包含图表
+  include_charts: true
+  # 输出格式: xlsx
+  output_format: xlsx
+
+# 数据处理配置
+processing:
+  # 滑动平均窗口大小
+  moving_average_window: 5
+  # 异常值检测阈值 (标准差倍数)
+  outlier_threshold: 3.0
